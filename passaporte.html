@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Passaporte N2</title><style>
+:root{--bg:#f4f1ea;--card:#fffdf8;--ink:#1d1b18;--mute:#6f685d;--acc:#b8232f;--line:#ddd5c5;--stamp:#1f4e8c}
+@media(prefers-color-scheme:dark){:root{--bg:#15130f;--card:#1f1c17;--ink:#f1ece2;--mute:#a39b8b;--acc:#ef5d66;--line:#37322a;--stamp:#6fa8ff;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:560px;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif;padding:16px 16px calc(90px + env(safe-area-inset-bottom))}
+h1{font-size:24px;margin:4px 0}h1 span{color:var(--acc)}h2{font-size:18px}
+.sub{color:var(--mute);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}
+input,select,button,.btn{font:inherit;width:100%;padding:11px;margin-top:8px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+button,.btn{display:block;text-align:center;text-decoration:none;background:var(--acc);border:0;color:#fff;font-weight:600;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.slot,.stamp{aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:11px;padding:6px;border:2px dashed var(--line);color:var(--mute)}
+.stamp{border:3px double var(--stamp);color:var(--stamp);transform:rotate(-6deg);font-weight:700}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;gap:8px;max-width:560px;margin:auto;padding:0 10px calc(10px + env(safe-area-inset-bottom));background:var(--bg)}
+video{width:100%;border-radius:12px;margin-top:8px}
+#qr{background:#fff;color:#000;text-align:center;border-radius:12px;padding:16px;margin-top:12px}#qr img{width:220px;height:220px}
+table{width:100%;border-collapse:collapse}td{border-bottom:1px solid var(--line);padding:6px 2px;font-size:14px}
+[hidden]{display:none!important}
+@media print{body>*:not(#qr){display:none}}
+
+:root{--bg:#fff;--card:#fff;--ink:#111;--mute:#555;--acc:#ffd100;--line:#111;--stamp:#111}
+@media(prefers-color-scheme:dark){:root{--bg:#000;--card:#141414;--ink:#fff;--mute:#c4c4c4;--line:#ffd100;--stamp:#ffd100;color-scheme:dark}}
+h1{background:#ffd100;color:#111;padding:12px 14px;border:3px solid #111;border-radius:12px}h1 span{color:#111}
+button,.btn{background:#ffd100;color:#111;border:2px solid #111}
+.card{border-width:2px}
+.stamp{background:#ffd100;color:#111;border-color:#111}
+nav{padding-top:8px;border-top:4px solid #ffd100}
+
+input,select,button,.btn{-webkit-appearance:none;appearance:none;font-size:16px;min-height:44px;touch-action:manipulation}
+html{-webkit-text-size-adjust:100%}
+body{padding-top:calc(16px + env(safe-area-inset-top));padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+.grid>*{min-width:0;overflow-wrap:anywhere}
+@media(max-width:360px){.slot,.stamp{font-size:9px}h1{font-size:20px}}
+nav>*{padding:8px 2px;font-size:14px}
+.grid{min-height:0;touch-action:pan-y}.slot{border-radius:12px}
+.pager{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:14px}.pager button{width:64px;margin:0;font-size:22px}.pager button:disabled{opacity:.35}.pager span{min-width:70px;text-align:center}
+
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1e2226;--mute:#666b70;--line:#dcd8ce;--acc:#f2b705;--stamp:#1e2226}
+h1{background:#24282d;color:#fff;border:0;border-radius:14px;padding:16px 14px 20px;text-align:center;position:relative}
+h1 span{color:#f2b705}
+h1::after{content:"";position:absolute;left:24px;right:24px;bottom:9px;border-bottom:3px dashed #f2b705}
+button,.btn{background:#24282d;color:#fff;border:0}
+.card{border:1px solid var(--line);box-shadow:0 2px 10px rgba(30,34,38,.07)}
+input,select,textarea{border:1px solid var(--line);background:var(--card)}
+.slot{border:2px dashed #cbc5b6;background:rgba(255,255,255,.5);color:var(--mute)}
+.stamp{background:#fdf1c4;color:#1e2226;border:3px double #1e2226}
+.b{background:#f2b705;border:0}
+nav{border-top:1px solid var(--line)}
+@media(prefers-color-scheme:dark){:root{--bg:#121417;--card:#1c1f24;--ink:#f3f1ec;--mute:#a4a8ad;--line:#33383f;--stamp:#f2b705}
+h1{background:#1c1f24}button,.btn{background:#f2b705;color:#1e2226}.slot{background:transparent;border-color:#444a52}}
+@media print{:root{--bg:#fff;--card:#fff;--ink:#000;--mute:#333}}
+.stamp b{font-size:13px}.stamp i{font-style:normal;font-size:10px}.stamp u{font-size:10px;text-decoration:none}.stamp[data-c]{cursor:pointer}
+</style><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20120%22%20width%3D%22100%22%20height%3D%22120%22%3E%3Cpath%20d%3D%22M10%20112V46a40%2040%200%200%201%2080%200v66z%22%20fill%3D%22%23fff%22%20stroke%3D%22%23111%22%20stroke-width%3D%225%22/%3E%3Cpath%20d%3D%22M10%2046a40%2040%200%200%201%2080%200z%22%20fill%3D%22%23ffd100%22%20stroke%3D%22%23111%22%20stroke-width%3D%225%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%2288%22%20font-family%3D%22Arial%2CHelvetica%2Csans-serif%22%20font-size%3D%2240%22%20font-weight%3D%22900%22%20text-anchor%3D%22middle%22%20fill%3D%22%23111%22%3EN2%3C/text%3E%3Crect%20x%3D%224%22%20y%3D%22110%22%20width%3D%2292%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23111%22/%3E%3C/svg%3E"><link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#24282d"><meta name="apple-mobile-web-app-title" content="Passaporte N2"></head><body>
+<img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20120%22%20width%3D%22100%22%20height%3D%22120%22%3E%3Cpath%20d%3D%22M10%20112V46a40%2040%200%200%201%2080%200v66z%22%20fill%3D%22%23fff%22%20stroke%3D%22%23111%22%20stroke-width%3D%225%22/%3E%3Cpath%20d%3D%22M10%2046a40%2040%200%200%201%2080%200z%22%20fill%3D%22%23ffd100%22%20stroke%3D%22%23111%22%20stroke-width%3D%225%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%2288%22%20font-family%3D%22Arial%2CHelvetica%2Csans-serif%22%20font-size%3D%2240%22%20font-weight%3D%22900%22%20text-anchor%3D%22middle%22%20fill%3D%22%23111%22%3EN2%3C/text%3E%3Crect%20x%3D%224%22%20y%3D%22110%22%20width%3D%2292%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23111%22/%3E%3C/svg%3E" alt="Marco da N2" width="70" height="84" style="display:block;margin:0 auto 8px">
+<h1>PASSAPORTE <span>N2</span></h1>
+<section id="cad"><button id="inst" hidden>Instalar no telemóvel</button><p class="sub" id="ios" hidden>No iPhone: toque em Partilhar e depois em “Adicionar ao ecrã principal”.</p><a class="btn" href="agenda.html">Agenda de eventos</a><a class="btn" href="parceiros.html">Parceiros e descontos</a><div class="card"><div id="fora"><p class="sub">Para validar carimbos, entre na sua conta.</p><a class="btn" href="index.html">Entrar ou criar conta</a></div>
+<div id="dentro" hidden><p class="sub" id="quem"></p><button id="lo">Terminar sessão</button><button id="del">Apagar a minha conta</button><div id="conf" hidden><p>Apaga a conta e todos os carimbos. Não dá para recuperar.</p><button id="sim">Sim, apagar</button><button id="nao">Cancelar</button><p id="dm" role="status"></p></div></div></div><p class="sub" id="n"></p><p class="sub">Toque num carimbo para ver o concelho.</p><div class="grid" id="g"></div><div class="pager"><button id="pgPrev" aria-label="Página anterior">‹</button><span id="pgInfo"></span><button id="pgNext" aria-label="Página seguinte">›</button></div><button id="sh">Partilhar esta página</button><select id="ver"></select><div class="card"><h2>Diploma da travessia</h2><p class="sub">Disponível com os 35 carimbos.</p><input id="nome" maxlength="40" placeholder="O seu nome"><button id="dip">Criar diploma</button><button id="ex">Ver exemplo</button></div></section>
+<section id="scan" hidden><div class="card">
+<p>Aponte a câmara ao QR do ponto N2. Funciona mesmo com o local fechado, desde que o QR esteja visível do exterior.</p>
+<video id="vid" playsinline muted hidden></video>
+<button id="go">Ligar câmara</button>
+<label class="btn">Fotografar o QR<input id="foto" type="file" accept="image/*" capture="environment" hidden></label>
+<input id="code" placeholder="Ou escreva o código do cartão"><button id="ok">Validar código</button>
+<p id="msg" role="status"></p></div></section>
+<p class="sub" id="pend" role="status"></p>
+<p class="sub"><a href="privacidade.html" style="color:inherit">Política de privacidade</a></p>
+<nav><button id="bc">Passaporte</button><button id="bs">Ler QR</button><a class="btn" href="mapa.html">Mapa</a><a class="btn" href="landing.html">Sobre</a></nav>
+<script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="config.js"></script>
+<script>
+var C="Chaves|Vila Pouca de Aguiar|Vila Real|Santa Marta de Penaguião|Peso da Régua|Lamego|Castro Daire|São Pedro do Sul|Viseu|Tondela|Santa Comba Dão|Mortágua|Penacova|Vila Nova de Poiares|Lousã|Góis|Pedrógão Grande|Sertã|Vila de Rei|Sardoal|Abrantes|Ponte de Sor|Avis|Mora|Coruche|Montemor-o-Novo|Viana do Alentejo|Alcácer do Sal|Ferreira do Alentejo|Aljustrel|Castro Verde|Almodôvar|Loulé|São Brás de Alportel|Faro".split("|");
+function $(i){return document.getElementById(i)}
+function load(k){try{return JSON.parse(localStorage.getItem(k))||{}}catch(e){return {}}}
+function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return "&#"+c.charCodeAt(0)+";"})}
+function ligar(k){return window.supabase&&typeof N2_URL!=="undefined"&&N2_URL.indexOf("SEU-")<0?supabase.createClient(N2_URL,N2_KEY,{auth:{storageKey:k}}):null}
+function local(){return new Promise(function(ok,no){if(!navigator.geolocation)return no();navigator.geolocation.getCurrentPosition(ok,no,{enableHighAccuracy:true,timeout:15000})})}
+</script>
+<script>
+var pg=0,S={},sb=ligar("n2-viajante"),stream,cv=document.createElement("canvas"),x=cv.getContext("2d",{willReadFrequently:true});
+function msg(t){$("msg").textContent=t}
+function draw(){var t=Object.keys(S).length;$("n").textContent=t+" de 35 concelhos carimbados"+(t===35?". Travessia completa!":"");
+var o=ordem(),tp=Math.ceil(C.length/9),h="";
+for(var k=pg*9;k<Math.min(pg*9+9,C.length);k++){var i=o[k];
+h+=i===undefined?'<div class="slot">'+(k+1)+'</div>':'<div class="stamp" data-c="'+(i+1)+'" style="transform:rotate('+(((i*7)%13)-6)+'deg)"><b>'+C[i]+'</b><i>N2 · '+(i+1)+'</i><u>'+esc(S[i])+'</u></div>'}
+$("g").innerHTML=h;$("pgInfo").textContent=(pg+1)+" / "+tp;$("pgPrev").disabled=!pg;$("pgNext").disabled=pg===tp-1}
+function ordem(){var o=(load("n2-ordem").l||[]).filter(function(i){return S[i]});Object.keys(S).forEach(function(k){if(o.indexOf(+k)<0)o.push(+k)});return o}
+function ultima(){pg=Math.max(0,Math.ceil(ordem().length/9)-1)}
+function puxar(){return sb.auth.getSession().then(function(r){var s=r.data.session;if(!s)return;
+return sb.from("carimbos").select("concelho,criado").eq("user_id",s.user.id).order("criado").then(function(q){if(q.error)return;S={};q.data.forEach(function(l){S[l.concelho-1]=new Date(l.criado).toLocaleDateString("pt-PT")});save("n2-carimbos",S);save("n2-ordem",{l:q.data.map(function(l){return l.concelho-1})});ultima();draw()})})}
+function stop(){if(stream)stream.getTracks().forEach(function(t){t.stop()});stream=null;$("vid").hidden=true}
+function tab(s){$("cad").hidden=s;$("scan").hidden=!s;if(!s)stop()}
+function handle(v){var m=/(?:[?&]t=|^)([0-9a-f]{32})(?:&|$)/.exec(String(v).trim());
+if(!m)return msg("Este código não é de um ponto N2.");
+if(!sb)return msg("Falta configurar o Supabase em config.js.");
+msg("A confirmar o local…");
+local().then(function(p){var f=fila().filter(function(i){return i.t!==m[1]});f.push({t:m[1],la:p.coords.latitude,lo:p.coords.longitude});save("n2-fila",{l:f});enviar()},
+function(){msg("Ative a localização para poder carimbar.")})}
+function fila(){return load("n2-fila").l||[]}
+function pend(){var n=fila().length;$("pend").textContent=n?n+" carimbo(s) à espera de internet. Serão validados quando abrir a app com rede.":""}
+var aEnviar=false;
+function enviar(){pend();var i=fila()[0];if(!i||aEnviar||!sb)return;aEnviar=true;
+sb.auth.getSession().then(function(r){if(!r.data.session)throw "conta";
+return sb.rpc("carimbar",{t:i.t,la:i.la,lo:i.lo})}).then(function(r){if(r.error)throw r.error;var d=r.data;
+save("n2-fila",{l:fila().filter(function(q){return q.t!==i.t})});
+if(d.estado==="invalido")msg("Este QR não está ativo.");
+else if(d.estado==="longe")msg("Está longe do ponto. Tem de estar no local para carimbar.");
+else msg((d.estado==="ok"?"Carimbo adicionado: ":"Já tinha o carimbo de ")+C[d.concelho-1]+".");
+aEnviar=false;pend();puxar();enviar()}).catch(function(e){aEnviar=false;msg(e==="conta"?"Leitura guardada. Entre na sua conta para validar o carimbo.":"Sem ligação. A leitura ficou guardada neste telemóvel.")})}
+addEventListener("online",enviar);
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});
+function read(src,w,h){if(!window.jsQR){msg("O leitor não carregou. Verifique a internet.");return true}
+var k=Math.min(1,900/Math.max(w,h));cv.width=w*k;cv.height=h*k;x.drawImage(src,0,0,cv.width,cv.height);
+var r=jsQR(x.getImageData(0,0,cv.width,cv.height).data,cv.width,cv.height);if(r)handle(r.data);return !!r}
+function tick(){if(!stream)return;var v=$("vid");if(v.videoWidth&&read(v,v.videoWidth,v.videoHeight))return stop();setTimeout(tick,200)}
+$("go").onclick=function(){stop();if(!navigator.mediaDevices)return msg("Câmara indisponível. Use “Fotografar o QR”.");
+navigator.mediaDevices.getUserMedia({video:{facingMode:"environment"}}).then(function(s){stream=s;var v=$("vid");v.srcObject=s;v.hidden=false;return v.play()}).then(tick).catch(function(){stop();msg("Sem acesso à câmara. Use “Fotografar o QR”.")})};
+$("foto").onchange=function(){var f=this.files[0];if(!f)return;var im=new Image();im.onload=function(){if(!read(im,im.width,im.height))msg("Não encontrei um QR na foto.");URL.revokeObjectURL(im.src)};im.src=URL.createObjectURL(f);this.value=""};
+$("ok").onclick=function(){handle($("code").value)};
+$("bc").onclick=function(){tab(false)};$("bs").onclick=function(){tab(true)};
+function virar(n){pg=Math.max(0,Math.min(Math.ceil(C.length/9)-1,pg+n));draw()}
+$("pgPrev").onclick=function(){virar(-1)};$("pgNext").onclick=function(){virar(1)};
+var tx=null;$("g").ontouchstart=function(e){tx=e.touches[0].clientX};$("g").ontouchend=function(e){if(tx===null)return;var d=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(d)>60){e.preventDefault();virar(d<0?1:-1)}};
+S=load("n2-carimbos");ultima();draw();if(sb)puxar();
+if(/[?&]t=/.test(location.search)){tab(true);handle(location.href);history.replaceState(null,"","passaporte.html")}
+enviar();
+</script>
+<script>
+function diploma(nome,exemplo){var c=document.createElement("canvas");c.width=1200;c.height=850;var g=c.getContext("2d");
+g.fillStyle="#ffd100";g.fillRect(0,0,1200,850);g.fillStyle="#fff";g.fillRect(40,40,1120,770);g.fillStyle="#111";g.fillRect(40,40,1120,150);g.textAlign="center";
+function t(x,y,px,cor){g.fillStyle=cor||"#111";g.font="bold "+px+"px system-ui,sans-serif";g.fillText(T(x),600,y,1040)}
+t("PASSAPORTE N2",140,64,"#ffd100");g.fillStyle="#fff";g.beginPath();g.arc(120,110,45,Math.PI,0);g.lineTo(165,175);g.lineTo(75,175);g.fill();g.fillStyle="#ffd100";g.beginPath();g.arc(120,110,45,Math.PI,0);g.fill();g.fillStyle="#111";g.font="bold 42px system-ui,sans-serif";g.fillText("N2",120,155);t("Diploma da travessia",290,56);t(nome,440,76);t("completou os 35 concelhos da Estrada Nacional 2",540,36);t("De Chaves a Faro",610,36);
+t(exemplo?"EXEMPLO, SEM VALIDADE":new Date().toLocaleDateString("pt-PT"),740,34);
+c.toBlob(function(b){var fx=window.File&&new File([b],"diploma-n2.png",{type:"image/png"});if(fx&&navigator.canShare&&navigator.canShare({files:[fx]})){navigator.share({files:[fx]}).catch(function(){});return}var a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=exemplo?"diploma-n2-exemplo.png":"diploma-n2.png";a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},10000)})}
+$("dip").onclick=function(){var n=$("nome").value.trim(),f=35-Object.keys(S).length;if(f>0)return alert("Faltam "+f+" concelhos.");if(!n)return alert("Escreva o seu nome.");diploma(n,false)};
+$("ex").onclick=function(){diploma($("nome").value.trim()||"Nome do viajante",true)};
+</script>
+<script>
+(function(){
+function ui(u){$("fora").hidden=!!u;$("dentro").hidden=!u;$("quem").textContent=u?u.email:""}
+$("lo").onclick=function(){sb.auth.signOut({scope:"local"}).then(function(){save("n2-carimbos",{});save("n2-fila",{l:[]});save("n2-convidado",{});location.replace("index.html")})};
+$("del").onclick=function(){$("conf").hidden=false};
+$("nao").onclick=function(){$("conf").hidden=true};
+$("sim").onclick=function(){sb.rpc("apagar_minha_conta").then(function(r){if(r.error){$("dm").textContent="Não foi possível apagar a conta.";return}$("lo").onclick()})};
+if(!sb)return;
+sb.auth.onAuthStateChange(function(ev,s){ui(s&&s.user);if(s)setTimeout(function(){puxar();enviar()},0)});
+sb.auth.getSession().then(function(r){if(!r.data.session&&!load("n2-convidado").s&&navigator.onLine!==false&&$("scan").hidden&&!fila().length)location.replace("index.html")});
+})();
+</script>
+<script>
+var D=[["Toque num carimbo para ver o concelho.", "Tap a stamp to see the municipality.", "Toque un sello para ver el municipio.", "Touchez un tampon pour voir la commune."], ["Partilhar esta página", "Share this page", "Compartir esta página", "Partager cette page"], ["Ver um concelho…", "View a municipality…", "Ver un municipio…", "Voir une commune…"], ["Parceiros e descontos", "Partners and discounts", "Socios y descuentos", "Partenaires et réductions"], ["Parceiros", "Partners", "Socios", "Partenaires"], ["Disponível para si", "Unlocked for you", "Disponible para usted", "Disponible pour vous"], ["Carimbos necessários:", "Stamps needed:", "Sellos necesarios:", "Tampons nécessaires :"], ["Ainda não há parceiros.", "No partners yet.", "Aún no hay socios.", "Aucun partenaire pour l’instant."], ["Mostre o seu passaporte no estabelecimento.", "Show your passport at the business.", "Muestre su pasaporte en el establecimiento.", "Présentez votre passeport dans l’établissement."], ["Instalar no telemóvel", "Install on phone", "Instalar en el móvil", "Installer sur le téléphone"], ["No iPhone: toque em Partilhar e depois em “Adicionar ao ecrã principal”.", "On iPhone: tap Share, then “Add to Home Screen”.", "En iPhone: toque Compartir y “Añadir a pantalla de inicio”.", "Sur iPhone : touchez Partager puis « Sur l’écran d’accueil »."], ["Agenda", "Events", "Agenda", "Agenda"], ["Todos os concelhos", "All municipalities", "Todos los municipios", "Toutes les communes"], ["Não há eventos marcados.", "No upcoming events.", "No hay eventos programados.", "Aucun événement prévu."], ["Mais informação", "More information", "Más información", "Plus d’informations"], ["Agenda de eventos", "Event calendar", "Agenda de eventos", "Agenda des événements"], ["Toque num concelho para ver o que visitar.","Tap a municipality to see what to visit.","Toque un municipio para ver qué visitar.","Touchez une commune pour voir quoi visiter."], ["O que visitar","What to visit","Qué visitar","À visiter"], ["Mapa","Map","Mapa","Carte"], ["Política de privacidade", "Privacy policy", "Política de privacidad", "Politique de confidentialité"], ["Apagar a minha conta", "Delete my account", "Eliminar mi cuenta", "Supprimer mon compte"], ["Apaga a conta e todos os carimbos. Não dá para recuperar.", "This deletes your account and all stamps. It cannot be undone.", "Se eliminan la cuenta y todos los sellos. No se puede recuperar.", "Le compte et tous les tampons seront supprimés définitivement."], ["Sim, apagar", "Yes, delete", "Sí, eliminar", "Oui, supprimer"], ["Cancelar", "Cancel", "Cancelar", "Annuler"], ["Não foi possível apagar a conta.", "Could not delete the account.", "No se pudo eliminar la cuenta.", "Impossible de supprimer le compte."], ["Continuar sem conta", "Continue without an account", "Continuar sin cuenta", "Continuer sans compte"], ["Entrar ou criar conta", "Sign in or create account", "Entrar o crear cuenta", "Se connecter ou créer un compte"], ["Para validar carimbos, entre na sua conta.", "Sign in to validate stamps.", "Inicie sesión para validar sellos.", "Connectez-vous pour valider les tampons."], ["Nova password (mínimo 8)", "New password (8 or more)", "Nueva contraseña (mínimo 8)", "Nouveau mot de passe (8 minimum)"], ["A minha conta", "My account", "Mi cuenta", "Mon compte"], ["Entrar com Google", "Sign in with Google", "Entrar con Google", "Se connecter avec Google"], ["Password (mínimo 8)", "Password (8 or more)", "Contraseña (mínimo 8)", "Mot de passe (8 minimum)"], ["Entrar", "Sign in", "Entrar", "Se connecter"], ["Criar conta", "Create account", "Crear cuenta", "Créer un compte"], ["Esqueci-me da password", "Forgot password", "Olvidé mi contraseña", "Mot de passe oublié"], ["Guardar nova password", "Save new password", "Guardar contraseña", "Enregistrer le mot de passe"], ["Terminar sessão", "Sign out", "Cerrar sesión", "Se déconnecter"], ["Leitura guardada. Entre na sua conta para validar o carimbo.", "Scan saved. Sign in to validate the stamp.", "Lectura guardada. Inicie sesión para validar el sello.", "Lecture enregistrée. Connectez-vous pour valider."], ["Indique o email e uma password com 8 ou mais caracteres.", "Enter your email and a password of 8 or more characters.", "Indique email y contraseña de 8 o más caracteres.", "Saisissez l’e-mail et un mot de passe de 8 caractères minimum."], ["Não foi possível entrar com Google.", "Google sign-in failed.", "No se pudo entrar con Google.", "Échec de la connexion Google."], ["Não foi possível entrar. Verifique os dados e confirme o email.", "Sign-in failed. Check your details and confirm your email.", "No se pudo entrar. Revise los datos y confirme el email.", "Connexion impossible. Vérifiez et confirmez votre e-mail."], ["Não foi possível criar a conta.", "Could not create the account.", "No se pudo crear la cuenta.", "Impossible de créer le compte."], ["Se o email for novo, vai receber uma mensagem para confirmar a conta.", "If the email is new, you will get a confirmation message.", "Si el email es nuevo, recibirá un mensaje de confirmación.", "Si l’e-mail est nouveau, vous recevrez un message de confirmation."], ["Escreva o seu email.", "Type your email.", "Escriba su email.", "Saisissez votre e-mail."], ["Não foi possível enviar. Tente mais tarde.", "Could not send. Try later.", "No se pudo enviar. Inténtelo más tarde.", "Envoi impossible. Réessayez plus tard."], ["Veja o seu email para definir uma nova password.", "Check your email to set a new password.", "Revise su email para crear otra contraseña.", "Consultez votre e-mail pour changer le mot de passe."], ["A password precisa de 8 ou mais caracteres.", "The password needs 8 or more characters.", "La contraseña necesita 8 o más caracteres.", "Le mot de passe doit avoir 8 caractères ou plus."], ["Não foi possível guardar.", "Could not save.", "No se pudo guardar.", "Enregistrement impossible."], ["Password alterada.", "Password changed.", "Contraseña cambiada.", "Mot de passe modifié."], ["PASSAPORTE", "PASSPORT", "PASAPORTE", "PASSEPORT"], ["PASSAPORTE N2", "N2 PASSPORT", "PASAPORTE N2", "PASSEPORT N2"], ["Passaporte", "Passport", "Pasaporte", "Passeport"], ["Ler QR", "Scan QR", "Leer QR", "Scanner QR"], ["Sobre", "About", "Acerca de", "À propos"], ["Aponte a câmara ao QR do ponto N2. Funciona mesmo com o local fechado, desde que o QR esteja visível do exterior.", "Point the camera at the N2 point’s QR code. It works even when the place is closed, if the code is visible from outside.", "Apunte la cámara al QR del punto N2. Funciona con el local cerrado si el QR se ve desde fuera.", "Visez le QR du point N2. Cela fonctionne même si le lieu est fermé, si le code est visible de l’extérieur."], ["Ligar câmara", "Open camera", "Abrir cámara", "Ouvrir la caméra"], ["Fotografar o QR", "Photograph the QR", "Fotografiar el QR", "Photographier le QR"], ["Ou escreva o código do cartão", "Or type the card code", "O escriba el código", "Ou saisissez le code"], ["Validar código", "Check code", "Validar código", "Valider le code"], ["Diploma da travessia", "Route certificate", "Diploma de la travesía", "Diplôme de la traversée"], ["Disponível com os 35 carimbos.", "Available with all 35 stamps.", "Disponible con los 35 sellos.", "Disponible avec les 35 tampons."], ["O seu nome", "Your name", "Su nombre", "Votre nom"], ["Criar diploma", "Create certificate", "Crear diploma", "Créer le diplôme"], ["Ver exemplo", "See sample", "Ver ejemplo", "Voir un exemple"], ["Este código não é de um ponto N2.", "This is not an N2 point code.", "Este código no es de un punto N2.", "Ce code n’est pas celui d’un point N2."], ["Falta configurar o Supabase em config.js.", "The app is not set up yet.", "La app aún no está configurada.", "L’application n’est pas encore configurée."], ["A confirmar o local…", "Checking your location…", "Comprobando su ubicación…", "Vérification du lieu…"], ["Ative a localização para poder carimbar.", "Turn on location to get a stamp.", "Active la ubicación para sellar.", "Activez la localisation pour tamponner."], ["Este QR não está ativo.", "This QR code is not active.", "Este QR no está activo.", "Ce QR n’est pas actif."], ["Está longe do ponto. Tem de estar no local para carimbar.", "You are too far from the point. You must be there.", "Está lejos del punto. Debe estar allí.", "Vous êtes trop loin du point. Vous devez être sur place."], ["Sem ligação. A leitura ficou guardada neste telemóvel.", "No connection. The scan is saved on this phone.", "Sin conexión. La lectura quedó guardada.", "Pas de connexion. La lecture est enregistrée."], ["O leitor não carregou. Verifique a internet.", "The scanner did not load. Check your internet.", "El lector no cargó. Revise su conexión.", "Le lecteur n’a pas chargé. Vérifiez la connexion."], ["Câmara indisponível. Use “Fotografar o QR”.", "Camera unavailable. Use “Photograph the QR”.", "Cámara no disponible. Use “Fotografiar el QR”.", "Caméra indisponible. Utilisez « Photographier le QR »."], ["Sem acesso à câmara. Use “Fotografar o QR”.", "No camera access. Use “Photograph the QR”.", "Sin acceso a la cámara. Use “Fotografiar el QR”.", "Accès à la caméra refusé. Utilisez « Photographier le QR »."], ["Não encontrei um QR na foto.", "No QR code found in the photo.", "No hay ningún QR en la foto.", "Aucun QR trouvé sur la photo."], ["Escreva o seu nome.", "Type your name.", "Escriba su nombre.", "Saisissez votre nom."], ["Nome do viajante", "Traveller’s name", "Nombre del viajero", "Nom du voyageur"], ["completou os 35 concelhos da Estrada Nacional 2", "completed all 35 municipalities of National Road 2", "completó los 35 municipios de la Nacional 2", "a parcouru les 35 communes de la Nationale 2"], ["De Chaves a Faro", "From Chaves to Faro", "De Chaves a Faro", "De Chaves à Faro"], ["EXEMPLO, SEM VALIDADE", "SAMPLE, NOT VALID", "EJEMPLO, SIN VALIDEZ", "EXEMPLE, SANS VALEUR"], ["Cada concelho da", "One stamp for every", "Cada municipio de la", "Chaque commune de la"], [", um carimbo", " municipality", ", un sello", ", un tampon"], ["Um passaporte digital para quem viaja de Chaves a Faro.", "A digital passport for travellers from Chaves to Faro.", "Un pasaporte digital para viajar de Chaves a Faro.", "Un passeport numérique pour voyager de Chaves à Faro."], ["Abrir o passaporte", "Open the passport", "Abrir el pasaporte", "Ouvrir le passeport"], ["Como funciona", "How it works", "Cómo funciona", "Comment ça marche"], ["1. Chegue ao ponto N2", "1. Arrive at an N2 point", "1. Llegue al punto N2", "1. Arrivez au point N2"], ["Procure o cartão QR, mesmo fora do horário de abertura.", "Look for the QR card, even outside opening hours.", "Busque el cartel QR, incluso fuera de horario.", "Cherchez la carte QR, même hors des heures d’ouverture."], ["2. Leia o QR", "2. Scan the QR", "2. Lea el QR", "2. Scannez le QR"], ["O carimbo entra no passaporte.", "The stamp is added to your passport.", "El sello entra en el pasaporte.", "Le tampon s’ajoute au passeport."], ["3. Complete a travessia", "3. Complete the route", "3. Complete la travesía", "3. Terminez la traversée"], ["Junte os 35 concelhos.", "Collect all 35 municipalities.", "Reúna los 35 municipios.", "Réunissez les 35 communes."], ["Para municípios e instituições", "For municipalities and institutions", "Para municipios e instituciones", "Pour les communes et institutions"], ["Pontos de carimbo disponíveis fora de horas, visitantes encaminhados para o território e, na versão final, estatísticas por ponto.", "Stamp points open after hours, visitors guided into the area and, in the final version, statistics per point.", "Puntos de sellado fuera de horario, visitantes hacia el territorio y, en la versión final, estadísticas por punto.", "Points de tampon hors horaires, visiteurs orientés vers le territoire et, en version finale, statistiques par point."], ["Criar um ponto de carimbo", "Create a stamp point", "Crear un punto de sellado", "Créer un point de tampon"], ["Proposta em demonstração. Não é uma aplicação oficial da Rota da N2.", "Demonstration proposal. Not an official N2 Route app.", "Propuesta de demostración. No es la app oficial de la Ruta N2.", "Proposition de démonstration. Application non officielle de la Route N2."]];
+var R=[[/^(\d+) de 35 concelhos carimbados(\. Travessia completa!)?$/,["$1 of 35 municipalities stamped","$1 de 35 municipios sellados","$1 communes sur 35 tamponnées"]],
+[/^(\d+) carimbo\(s\) à espera.*$/,["$1 stamp(s) waiting for internet. Open the app when online.","$1 sello(s) esperando conexión. Abra la app con internet.","$1 tampon(s) en attente de connexion. Ouvrez l’application en ligne."]],
+[/^Carimbo adicionado: (.*)$/,["Stamp added: $1","Sello añadido: $1","Tampon ajouté : $1"]],
+[/^Já (?:tinha|tem) o carimbo de (.*)$/,["You already have the stamp for $1","Ya tiene el sello de $1","Vous avez déjà le tampon de $1"]],
+[/^Faltam (\d+) concelhos\.$/,["$1 municipalities to go.","Faltan $1 municipios.","Il manque $1 communes."]]];
+var L="pt";try{L=localStorage.getItem("n2-lang")||(navigator.language||"pt").slice(0,2)}catch(e){}
+var LI=["pt","en","es","fr"].indexOf(L);if(LI<0){L="en";LI=1}
+function T(s){if(!LI)return s;var k=String(s).trim();if(!k)return s;
+for(var i=0;i<D.length;i++)if(D[i][0]===k)return String(s).replace(k,function(){return D[i][LI]});
+for(var j=0;j<R.length;j++)if(R[j][0].test(k))return k.replace(R[j][0],R[j][1][LI-1]);return s}
+function tr(n){if(n.nodeType===3){if(n.parentNode&&/SCRIPT|STYLE/.test(n.parentNode.nodeName))return;var v=T(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v}
+else{if(n.placeholder)n.placeholder=T(n.placeholder);Array.prototype.forEach.call(n.childNodes,tr)}}
+document.documentElement.lang=L;
+var sel=document.createElement("select");sel.setAttribute("aria-label","Idioma / Language");
+sel.innerHTML='<option value="pt">Português</option><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option>';
+sel.value=L;sel.onchange=function(){try{localStorage.setItem("n2-lang",sel.value)}catch(e){}location.reload()};
+document.body.insertBefore(sel,document.body.firstChild);
+tr(document.body);
+new MutationObserver(function(m){m.forEach(function(x){Array.prototype.forEach.call(x.addedNodes,tr)})}).observe(document.body,{childList:true,subtree:true});
+var al=window.alert;window.alert=function(s){al.call(window,T(s))};
+</script>
+<script>
+$("g").onclick=function(e){var el=e.target.closest(".stamp[data-c]");if(el)location.href="concelho.html?c="+el.getAttribute("data-c")};
+$("ver").innerHTML='<option value="">Ver um concelho…</option>'+C.map(function(c,i){return '<option value="'+(i+1)+'">'+(i+1)+". "+c+"</option>"}).join("");
+$("ver").onchange=function(){if(this.value)location.href="concelho.html?c="+this.value;this.value=""};
+$("sh").onclick=function(){var o=ordem(),cv=document.createElement("canvas");cv.width=900;cv.height=1040;var g=cv.getContext("2d");
+g.fillStyle="#f6f4ef";g.fillRect(0,0,900,1040);g.textAlign="center";g.fillStyle="#1e2226";g.font="bold 44px system-ui,sans-serif";g.fillText("PASSAPORTE N2",450,75);
+for(var j=0;j<9&&pg*9+j<C.length;j++){var i=o[pg*9+j],x=160+(j%3)*290,y=260+Math.floor(j/3)*290;g.beginPath();g.arc(x,y,125,0,7);g.setLineDash(i===undefined?[12,10]:[]);g.lineWidth=i===undefined?3:7;g.strokeStyle=i===undefined?"#cbc5b6":"#1e2226";if(i!==undefined){g.fillStyle="#fdf1c4";g.fill()}g.stroke();
+g.fillStyle="#1e2226";if(i===undefined){g.font="36px system-ui,sans-serif";g.fillText(pg*9+j+1,x,y+12)}else{g.font="bold 28px system-ui,sans-serif";g.fillText(C[i],x,y,225);g.font="22px system-ui,sans-serif";g.fillText(S[i],x,y+42)}}
+cv.toBlob(function(b){var f=window.File&&new File([b],"passaporte-n2.png",{type:"image/png"});if(f&&navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f]}).catch(function(){});return}
+var a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="passaporte-n2.png";a.click()})};
+</script>
+<script>
+(function(){var p,app=(window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone;
+if(app)return;
+if(/iphone|ipad|ipod/i.test(navigator.userAgent))$("ios").hidden=false;
+addEventListener("beforeinstallprompt",function(e){e.preventDefault();p=e;$("inst").hidden=false});
+$("inst").onclick=function(){if(!p)return;p.prompt();p=null;$("inst").hidden=true};
+addEventListener("appinstalled",function(){$("inst").hidden=true})})();
+</script>
+</body></html>
