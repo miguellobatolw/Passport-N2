@@ -1,3 +1,2 @@
-// Preencher com os dados do projeto NOVO (Project Settings > API).
-// Só a chave "anon" / "publishable". Nunca a "service_role" nem uma "secret".
-var N2_URL="https://SEU-PROJETO.supabase.co", N2_KEY="SUA-CHAVE-ANON";
+// Projeto Supabase da N2. A chave "publishable" pode estar no GitHub; a "secret" nunca.
+var N2_URL="https://pmrkabpilfmwtylelmwz.supabase.co", N2_KEY="sb_publishable_qnFu3NuxlzQ5MRNIkqnWQQ_wg3B0dtt";
